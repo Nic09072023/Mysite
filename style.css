@@ -1,0 +1,118 @@
+/* Reset e impostazioni base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f9;
+    padding: 20px;
+}
+
+/* Header e Titoli */
+h1 {
+    color: #1a3a5a; /* Blu scuro professionale */
+    border-bottom: 2px solid #1a3a5a;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 24px;
+}
+
+h2 {
+    color: #2c5282;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 5px solid #2c5282;
+    padding-left: 15px;
+    font-size: 20px;
+    background: #ebf4ff;
+}
+
+h3 {
+    font-size: 18px;
+    color: #2d3748;
+    margin-bottom: 5px;
+}
+
+/* Navigazione */
+.menu ul {
+    list-style: none;
+    display: flex;
+    background: #1a3a5a;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.menu ul li {
+    margin-right: 20px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {
+    color: #bee3f8;
+}
+
+/* Layout Sezioni */
+div[id] {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Stile specifico per le date (ex id="data_study") */
+.data_study {
+    font-weight: bold;
+    color: #718096;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+/* Lista Competenze e Esperienze */
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Immagine Profilo */
+.image img {
+    border-radius: 50%; /* Rende l'immagine circolare come nel CV */
+    border: 3px solid #1a3a5a;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #718096;
+    font-size: 0.8em;
+}
+
+/* Link Contatti */
+.contatto a {
+    color: #2b6cb0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contatto a:hover {
+    text-decoration: underline;
+}
